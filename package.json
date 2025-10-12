@@ -12,7 +12,7 @@
   "dependencies": {
     "@medusajs/medusa": "^2.10.3",
     "@medusajs/framework": "^2.0.0",
-    "pg": "^8.11.3",
+    "pg": "^8.16.3",
     "reflect-metadata": "^0.1.13"
   }
 }
