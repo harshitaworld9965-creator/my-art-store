@@ -1,3 +1,4 @@
-require("@medusajs/medusa").default().then((medusa) => {
-  medusa.start();
-});
+import { Medusa } from "@medusajs/medusa"
+
+const medusa = new Medusa()
+medusa.start()
