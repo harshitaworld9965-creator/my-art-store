@@ -1,6 +1,7 @@
 module.exports = {
   projectConfig: {
     databaseUrl: process.env.DATABASE_URL,
+    redisUrl: process.env.REDIS_URL,
     http: {
       storeCors: "*",
       adminCors: "*", 
