@@ -5,12 +5,11 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "build": "npx tsc --skipLibCheck || echo 'TypeScript compilation optional'",
-    "start": "medusa start",
-    "dev": "medusa develop"
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "dependencies": {
-    "@medusajs/framework": "^2.0.0",
+    "@medusajs/medusa": "^2.10.3",
     "pg": "^8.11.3"
   }
 }
