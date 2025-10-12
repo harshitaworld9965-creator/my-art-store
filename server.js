@@ -1,4 +1,4 @@
-import { Medusa } from "@medusajs/medusa"
+const { Medusa } = require('@medusajs/medusa')
 
 const medusa = new Medusa()
-medusa.start()
+medusa.start().catch(console.error)

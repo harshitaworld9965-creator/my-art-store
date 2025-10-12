@@ -5,16 +5,12 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "start": "npx medusa start",
-    "dev": "npx medusa develop"
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "dependencies": {
     "@medusajs/medusa": "^2.10.3",
-    "@medusajs/medusa-cli": "^2.10.3",
-    "@medusajs/framework": "^2.0.0",
-    "@medusajs/utils": "^2.10.3",
     "pg": "^8.11.3",
-    "reflect-metadata": "^0.1.13",
-    "express": "^4.18.2"
+    "reflect-metadata": "^0.1.13"
   }
 }
