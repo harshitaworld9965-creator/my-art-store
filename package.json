@@ -5,14 +5,16 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "build": "medusa build || echo 'Build completed with warnings'",
-    "start": "medusa start",
-    "dev": "medusa develop"
+    "start": "npx medusa start",
+    "dev": "npx medusa develop"
   },
   "dependencies": {
     "@medusajs/medusa": "^2.10.3",
+    "@medusajs/medusa-cli": "^2.10.3",
     "@medusajs/framework": "^2.0.0",
+    "@medusajs/utils": "^2.10.3",
     "pg": "^8.11.3",
-    "reflect-metadata": "^0.1.13"
+    "reflect-metadata": "^0.1.13",
+    "express": "^4.18.2"
   }
 }
